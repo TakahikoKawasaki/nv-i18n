@@ -464,14 +464,14 @@ public enum CurrencyCode
 
     /**
      * <a href="http://en.wikipedia.org/wiki/Unidad_de_Fomento">Unidad de Fomento</a>
-     * [numeric code = 990, minor unit = 0, fund]
+     * [numeric code = 990, minor unit = 4, fund]
      *
      * <p>Used by:</p>
      * <ul>
      * <li>{@link CountryCode#CL CL}: CHILE
      * </ul>
      */
-    CLF("Unidad de Fomento", 990, 0, CountryCode.CL)
+    CLF("Unidad de Fomento", 990, 4, CountryCode.CL)
     {
         @Override
         public boolean isFund()

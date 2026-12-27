@@ -179,4 +179,11 @@ public class CurrencyCodeTest
     {
         assertSame(CurrencyCode.UNDEFINED, getByCode("undefined", false));
     }
+
+
+    @Test
+    public void testClfMinorUnit()
+    {
+        assertEquals(4, CurrencyCode.CLF.getMinorUnit());
+    }
 }
